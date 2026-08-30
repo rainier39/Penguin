@@ -76,6 +76,9 @@ if os.path.isfile(configfile):
       # Ignore comments.
       if line.startswith("#"):
         continue
+      # Ignore blank lines.
+      if (line == ""):
+        continue
       # Ignore invalid lines.
       if "=" not in line:
         log(f"Warning: invalid entry on line {linenum} in config.cfg")

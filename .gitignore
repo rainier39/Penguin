@@ -1,0 +1,4 @@
+# Don't commit DB files.
+db.dat
+# Don't commit log files.
+penguin.log
